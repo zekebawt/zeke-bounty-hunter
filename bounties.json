@@ -1,0 +1,510 @@
+{
+  "last_updated": "2026-02-04T14:14:09.313387",
+  "total_bounties": 30,
+  "bounties": [
+    {
+      "title": "feat: Take into account guest's availability when rescheduling",
+      "url": "https://github.com/calcom/cal.com/pull/27593",
+      "number": 27593,
+      "repo": "cal.com",
+      "org": "calcom",
+      "created_at": "2026-02-03T19:56:45Z",
+      "bounty_amount": "$200",
+      "labels": [
+        "\u2728 feature",
+        "\ud83e\uddf9 Improvements",
+        "Medium priority",
+        "\ud83d\udc8e Bounty",
+        "bookings",
+        "community",
+        "$200",
+        "size/L"
+      ]
+    },
+    {
+      "title": "feat: Add LawPay payment integration with IOLTA trust accounting support",
+      "url": "https://github.com/calcom/cal.com/pull/27470",
+      "number": 27470,
+      "repo": "cal.com",
+      "org": "calcom",
+      "created_at": "2026-02-01T08:23:03Z",
+      "bounty_amount": "$50",
+      "labels": [
+        "\u2728 feature",
+        "\ud83d\ude4b\ud83c\udffb\u200d\u2642\ufe0fhelp wanted",
+        "app-store",
+        "Low priority",
+        "\ud83d\udc8e Bounty",
+        "community",
+        "$50",
+        "size/XXL"
+      ]
+    },
+    {
+      "title": "feat: add BigBlueButton video conferencing integration",
+      "url": "https://github.com/calcom/cal.com/pull/27469",
+      "number": 27469,
+      "repo": "cal.com",
+      "org": "calcom",
+      "created_at": "2026-02-01T06:02:02Z",
+      "bounty_amount": "$50",
+      "labels": [
+        "\u2728 feature",
+        "\ud83d\ude4b\ud83c\udffb\u200d\u2642\ufe0fhelp wanted",
+        "app-store",
+        "\ud83d\udc8e Bounty",
+        "community",
+        "consumer",
+        "$50",
+        "size/L"
+      ]
+    },
+    {
+      "title": "feat(insights): add most cancelled event types table (#18657)",
+      "url": "https://github.com/calcom/cal.com/pull/27417",
+      "number": 27417,
+      "repo": "cal.com",
+      "org": "calcom",
+      "created_at": "2026-01-30T02:30:31Z",
+      "bounty_amount": null,
+      "labels": [
+        "\u2728 feature",
+        "\ud83d\udc8e Bounty",
+        "\ud83d\udcb0 Rewarded",
+        "insights",
+        "community",
+        "size/XL"
+      ]
+    },
+    {
+      "title": "feat: add BigBlueButton video conferencing integration",
+      "url": "https://github.com/calcom/cal.com/pull/27369",
+      "number": 27369,
+      "repo": "cal.com",
+      "org": "calcom",
+      "created_at": "2026-01-29T00:03:44Z",
+      "bounty_amount": "$50",
+      "labels": [
+        "\u2728 feature",
+        "\ud83d\ude4b\ud83c\udffb\u200d\u2642\ufe0fhelp wanted",
+        "app-store",
+        "\ud83d\udc8e Bounty",
+        "community",
+        "consumer",
+        "$50",
+        "size/L"
+      ]
+    },
+    {
+      "title": "feat: add LawPay payment integration",
+      "url": "https://github.com/calcom/cal.com/pull/27353",
+      "number": 27353,
+      "repo": "cal.com",
+      "org": "calcom",
+      "created_at": "2026-01-28T16:22:45Z",
+      "bounty_amount": "$50",
+      "labels": [
+        "\u2728 feature",
+        "\ud83d\ude4b\ud83c\udffb\u200d\u2642\ufe0fhelp wanted",
+        "app-store",
+        "Low priority",
+        "\u2757\ufe0f .env changes",
+        "\ud83d\udc8e Bounty",
+        "core",
+        "\ud83d\ude4b Bounty claim",
+        "$50",
+        "size/XL"
+      ]
+    },
+    {
+      "title": "feat: add booking question field types to routing forms",
+      "url": "https://github.com/calcom/cal.com/pull/27317",
+      "number": 27317,
+      "repo": "cal.com",
+      "org": "calcom",
+      "created_at": "2026-01-28T02:18:21Z",
+      "bounty_amount": "$50",
+      "labels": [
+        "\u2728 feature",
+        "\ud83e\uddf9 Improvements",
+        "\ud83d\udc8e Bounty",
+        "routing-forms",
+        "event-types",
+        "community",
+        "$50",
+        "size/L"
+      ]
+    },
+    {
+      "title": "[Enhancement]: OAUTH only self registering.",
+      "url": "https://github.com/coollabsio/coolify/issues/8042",
+      "number": 8042,
+      "repo": "coolify",
+      "org": "coollabsio",
+      "created_at": "2026-01-25T22:33:50Z",
+      "bounty_amount": "$50",
+      "labels": [
+        "\ud83d\udc8e Bounty",
+        "\ud83d\udd0d Triage",
+        "\u2728 Enhancement",
+        "$50"
+      ]
+    },
+    {
+      "title": "Add CVE-2023-35708 (vKEV)",
+      "url": "https://github.com/projectdiscovery/nuclei-templates/pull/15024",
+      "number": 15024,
+      "repo": "nuclei-templates",
+      "org": "projectdiscovery",
+      "created_at": "2026-01-23T01:22:02Z",
+      "bounty_amount": null,
+      "labels": [
+        "Done",
+        "\ud83d\udc8e Bounty"
+      ]
+    },
+    {
+      "title": "Bounty: Deeplinks support + Raycast Extension",
+      "url": "https://github.com/CapSoftware/Cap/issues/1540",
+      "number": 1540,
+      "repo": "Cap",
+      "org": "CapSoftware",
+      "created_at": "2026-01-21T14:26:53Z",
+      "bounty_amount": "$200",
+      "labels": [
+        "\ud83d\udc8e Bounty",
+        "$200"
+      ]
+    },
+    {
+      "title": "Add CVE-2021-28480/28481 (vKEV)",
+      "url": "https://github.com/projectdiscovery/nuclei-templates/pull/14959",
+      "number": 14959,
+      "repo": "nuclei-templates",
+      "org": "projectdiscovery",
+      "created_at": "2026-01-20T03:18:54Z",
+      "bounty_amount": null,
+      "labels": [
+        "Status: In Progress",
+        "\ud83d\udc8e Bounty"
+      ]
+    },
+    {
+      "title": "fix: exchange 2019 ntlm support",
+      "url": "https://github.com/calcom/cal.com/pull/26993",
+      "number": 26993,
+      "repo": "cal.com",
+      "org": "calcom",
+      "created_at": "2026-01-19T10:44:13Z",
+      "bounty_amount": "$40",
+      "labels": [
+        "\ud83d\udc1b bug",
+        "\ud83d\ude4b\ud83c\udffb\u200d\u2642\ufe0fhelp wanted",
+        "app-store",
+        "Low priority",
+        "\ud83d\udc8e Bounty",
+        "\ud83d\ude4b Bounty claim",
+        "community",
+        "$40",
+        "size/XL"
+      ]
+    },
+    {
+      "title": "feat: allow email invites in team event-type assignment",
+      "url": "https://github.com/calcom/cal.com/pull/26957",
+      "number": 26957,
+      "repo": "cal.com",
+      "org": "calcom",
+      "created_at": "2026-01-17T08:21:08Z",
+      "bounty_amount": "$20",
+      "labels": [
+        "\u2728 feature",
+        "\ud83d\ude4b\ud83c\udffb\u200d\u2642\ufe0fhelp wanted",
+        "Low priority",
+        "teams",
+        "\ud83d\udc8e Bounty",
+        "event-types",
+        "\ud83d\ude4b Bounty claim",
+        "community",
+        "$20",
+        "size/L"
+      ]
+    },
+    {
+      "title": "feat: Allow inviting new members via assignment email input",
+      "url": "https://github.com/calcom/cal.com/pull/26850",
+      "number": 26850,
+      "repo": "cal.com",
+      "org": "calcom",
+      "created_at": "2026-01-14T19:29:11Z",
+      "bounty_amount": "$20",
+      "labels": [
+        "\u2728 feature",
+        "\ud83d\ude4b\ud83c\udffb\u200d\u2642\ufe0fhelp wanted",
+        "Low priority",
+        "teams",
+        "\ud83d\udc8e Bounty",
+        "event-types",
+        "\ud83d\ude4b Bounty claim",
+        "community",
+        "$20",
+        "size/L"
+      ]
+    },
+    {
+      "title": "\ud83c\udfaf Bounty: Feature Flag Folders for Organization",
+      "url": "https://github.com/databuddy-analytics/Databuddy/issues/271",
+      "number": 271,
+      "repo": "Databuddy",
+      "org": "databuddy-analytics",
+      "created_at": "2026-01-14T08:02:09Z",
+      "bounty_amount": "$15",
+      "labels": [
+        "enhancement",
+        "bounty",
+        "\ud83d\udc8e Bounty",
+        "$15"
+      ]
+    },
+    {
+      "title": "Add CVE-2021-22017 (KEV and vKEV)",
+      "url": "https://github.com/projectdiscovery/nuclei-templates/pull/14863",
+      "number": 14863,
+      "repo": "nuclei-templates",
+      "org": "projectdiscovery",
+      "created_at": "2026-01-14T04:52:03Z",
+      "bounty_amount": null,
+      "labels": [
+        "Done",
+        "\ud83d\udc8e Bounty"
+      ]
+    },
+    {
+      "title": "\ud83c\udfaf Bounty: Uptime Monitoring Alarm Integration",
+      "url": "https://github.com/databuddy-analytics/Databuddy/issues/268",
+      "number": 268,
+      "repo": "Databuddy",
+      "org": "databuddy-analytics",
+      "created_at": "2026-01-13T21:49:02Z",
+      "bounty_amount": "$15",
+      "labels": [
+        "enhancement",
+        "bounty",
+        "\ud83d\udc8e Bounty",
+        "$15"
+      ]
+    },
+    {
+      "title": "\ud83c\udfaf Bounty: Alarms System - Database, API & Dashboard UI",
+      "url": "https://github.com/databuddy-analytics/Databuddy/issues/267",
+      "number": 267,
+      "repo": "Databuddy",
+      "org": "databuddy-analytics",
+      "created_at": "2026-01-13T21:48:11Z",
+      "bounty_amount": "$15",
+      "labels": [
+        "enhancement",
+        "bounty",
+        "\ud83d\udc8e Bounty",
+        "$15"
+      ]
+    },
+    {
+      "title": "feat: check guest availability during host reschedule",
+      "url": "https://github.com/calcom/cal.com/pull/26811",
+      "number": 26811,
+      "repo": "cal.com",
+      "org": "calcom",
+      "created_at": "2026-01-13T20:39:01Z",
+      "bounty_amount": "$200",
+      "labels": [
+        "\u2728 feature",
+        "\ud83e\uddf9 Improvements",
+        "Medium priority",
+        "\ud83d\udc8e Bounty",
+        "bookings",
+        "\ud83d\ude4b Bounty claim",
+        "community",
+        "$200",
+        "size/XL"
+      ]
+    },
+    {
+      "title": "fix: add Exchange Server 2016 on-premise support",
+      "url": "https://github.com/calcom/cal.com/pull/26704",
+      "number": 26704,
+      "repo": "cal.com",
+      "org": "calcom",
+      "created_at": "2026-01-10T19:45:18Z",
+      "bounty_amount": "$40",
+      "labels": [
+        "\ud83d\udc1b bug",
+        "\ud83d\ude4b\ud83c\udffb\u200d\u2642\ufe0fhelp wanted",
+        "app-store",
+        "Low priority",
+        "\ud83d\udc8e Bounty",
+        "community",
+        "$40",
+        "size/L"
+      ]
+    },
+    {
+      "title": "[Provider] Add OpenRouter support",
+      "url": "https://github.com/archestra-ai/archestra/issues/1929",
+      "number": 1929,
+      "repo": "archestra",
+      "org": "archestra-ai",
+      "created_at": "2026-01-08T11:46:34Z",
+      "bounty_amount": "$50",
+      "labels": [
+        "enhancement",
+        "\ud83d\udc8e Bounty",
+        "$50",
+        "provider"
+      ]
+    },
+    {
+      "title": "[Provider] Add Groq support",
+      "url": "https://github.com/archestra-ai/archestra/issues/1856",
+      "number": 1856,
+      "repo": "archestra",
+      "org": "archestra-ai",
+      "created_at": "2026-01-06T13:10:13Z",
+      "bounty_amount": "$50",
+      "labels": [
+        "enhancement",
+        "\ud83d\udc8e Bounty",
+        "$50",
+        "provider",
+        "bounty"
+      ]
+    },
+    {
+      "title": "[Provider] Add MiniMax support",
+      "url": "https://github.com/archestra-ai/archestra/issues/1855",
+      "number": 1855,
+      "repo": "archestra",
+      "org": "archestra-ai",
+      "created_at": "2026-01-06T12:56:46Z",
+      "bounty_amount": "$50",
+      "labels": [
+        "enhancement",
+        "\ud83d\udc8e Bounty",
+        "$50",
+        "provider",
+        "bounty"
+      ]
+    },
+    {
+      "title": "[Provider] Add Perplexity support",
+      "url": "https://github.com/archestra-ai/archestra/issues/1854",
+      "number": 1854,
+      "repo": "archestra",
+      "org": "archestra-ai",
+      "created_at": "2026-01-06T12:56:45Z",
+      "bounty_amount": "$50",
+      "labels": [
+        "enhancement",
+        "\ud83d\udc8e Bounty",
+        "$50",
+        "provider",
+        "bounty"
+      ]
+    },
+    {
+      "title": "[Provider] Add x.ai (Grok) support",
+      "url": "https://github.com/archestra-ai/archestra/issues/1850",
+      "number": 1850,
+      "repo": "archestra",
+      "org": "archestra-ai",
+      "created_at": "2026-01-06T12:56:42Z",
+      "bounty_amount": "$50",
+      "labels": [
+        "enhancement",
+        "\ud83d\udc8e Bounty",
+        "$50",
+        "provider",
+        "bounty"
+      ]
+    },
+    {
+      "title": "[Provider] Add DeepSeek support",
+      "url": "https://github.com/archestra-ai/archestra/issues/1846",
+      "number": 1846,
+      "repo": "archestra",
+      "org": "archestra-ai",
+      "created_at": "2026-01-06T12:32:14Z",
+      "bounty_amount": "$50",
+      "labels": [
+        "enhancement",
+        "\ud83d\udc8e Bounty",
+        "$50",
+        "provider",
+        "bounty"
+      ]
+    },
+    {
+      "title": "feat(app-store): Add Lever ATS integration via Lever",
+      "url": "https://github.com/calcom/cal.com/pull/26447",
+      "number": 26447,
+      "repo": "cal.com",
+      "org": "calcom",
+      "created_at": "2026-01-05T08:19:39Z",
+      "bounty_amount": "$200",
+      "labels": [
+        "\ud83d\ude4b\ud83c\udffb\u200d\u2642\ufe0fhelp wanted",
+        "app-store",
+        "Low priority",
+        "\ud83d\udc8e Bounty",
+        "Stale",
+        "\ud83d\ude4b Bounty claim",
+        "community",
+        "$200",
+        "size/XXL",
+        "devin-conflict-resolution"
+      ]
+    },
+    {
+      "title": "`resume.cfg` may be written before the tool fully validates or flushes the current processing",
+      "url": "https://github.com/projectdiscovery/httpx/issues/2345",
+      "number": 2345,
+      "repo": "httpx",
+      "org": "projectdiscovery",
+      "created_at": "2025-12-27T14:48:16Z",
+      "bounty_amount": "$75",
+      "labels": [
+        "Type: Bug",
+        "\ud83d\udc8e Bounty",
+        "$75"
+      ]
+    },
+    {
+      "title": "CVE-2018-8581 - Microsoft Exchange Server - Elevation of Privilege \ud83d\udcb0",
+      "url": "https://github.com/projectdiscovery/nuclei-templates/issues/14576",
+      "number": 14576,
+      "repo": "nuclei-templates",
+      "org": "projectdiscovery",
+      "created_at": "2025-12-26T02:00:08Z",
+      "bounty_amount": "$100",
+      "labels": [
+        "\ud83d\udc8e Bounty",
+        "$100"
+      ]
+    },
+    {
+      "title": "[Enhancement]: Don't timeout public database proxies after 10 min",
+      "url": "https://github.com/coollabsio/coolify/issues/7743",
+      "number": 7743,
+      "repo": "coolify",
+      "org": "coollabsio",
+      "created_at": "2025-12-23T06:11:39Z",
+      "bounty_amount": "$100",
+      "labels": [
+        "\ud83d\udc8e Bounty",
+        "\ud83d\udd0d Triage",
+        "\u2728 Enhancement",
+        "$100"
+      ]
+    }
+  ]
+}
